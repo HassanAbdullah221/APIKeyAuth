@@ -1,0 +1,566 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:dtos\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:dtos\\createuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\OneDrive\\Desktop\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\migrations\\20260212105156_remove-password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:migrations\\20260212105156_remove-password.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:dtos\\updateuserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\mappings\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:mappings\\userprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\webapplication4.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:webapplication4.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\VehiclesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\UsersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\PurchasesController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\OtpController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\RoleNames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\Vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\User.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\Purchase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\Otp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\VehicleDtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\PurchaseDtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\OtpDtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\AuthDtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\security\\apikeyauthattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:security\\apikeyauthattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\migrations\\20260210133051_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:migrations\\20260210133051_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\hassa\\source\\repos\\WebApplication4\\Migrations\\20260210132002_UpdateUserConstraints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260210132002_UpdateUserConstraints.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\webapplication4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:webapplication4.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\webapplication4.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:webapplication4.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\migrations\\20260212061453_adduserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:migrations\\20260212061453_adduserrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|c:\\users\\hassa\\source\\repos\\webapplication4\\migrations\\20260212053637_addpasswordhash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{35DB22F4-AE44-4E2C-B724-66B88FABB9A7}|WebApplication4.csproj|solutionrelative:migrations\\20260212053637_addpasswordhash.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 31,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAAcVAAAAAAAAAAAYwBoVAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-15T09:12:11.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Users\\hassa\\OneDrive\\Desktop\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive\\Desktop\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Users\\hassa\\OneDrive\\Desktop\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\OneDrive\\Desktop\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAMYUAAAAAAAAAAAqwBwVAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2026-02-15T09:09:22.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20260212105156_remove-password.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Migrations\\20260212105156_remove-password.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260212105156_remove-password.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Migrations\\20260212105156_remove-password.cs",
+              "RelativeToolTip": "Migrations\\20260212105156_remove-password.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAcAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T10:51:56.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "VehiclesController.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\VehiclesController.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\Controllers\\VehiclesController.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\VehiclesController.cs",
+              "RelativeToolTip": "..\\Task\\Task\\Controllers\\VehiclesController.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:36:42.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "..\\Task\\Task\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:36:36.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PurchasesController.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\PurchasesController.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\Controllers\\PurchasesController.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\PurchasesController.cs",
+              "RelativeToolTip": "..\\Task\\Task\\Controllers\\PurchasesController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:36:26.824Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OtpController.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\OtpController.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\Controllers\\OtpController.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\OtpController.cs",
+              "RelativeToolTip": "..\\Task\\Task\\Controllers\\OtpController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:36:19.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "..\\Task\\Task\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:35:49.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\Models\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\Vehicle.cs",
+              "RelativeToolTip": "..\\Task\\Task\\Models\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:35:25.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\User.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\User.cs",
+              "RelativeToolTip": "..\\Task\\Task\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:35:16.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RoleNames.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\RoleNames.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\Models\\RoleNames.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\RoleNames.cs",
+              "RelativeToolTip": "..\\Task\\Task\\Models\\RoleNames.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:35:11.638Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Purchase.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\Purchase.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\Models\\Purchase.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\Purchase.cs",
+              "RelativeToolTip": "..\\Task\\Task\\Models\\Purchase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:35:01.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Otp.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\Otp.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\Models\\Otp.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\Models\\Otp.cs",
+              "RelativeToolTip": "..\\Task\\Task\\Models\\Otp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:34:52.946Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "VehicleDtos.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\VehicleDtos.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\DTOs\\VehicleDtos.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\VehicleDtos.cs",
+              "RelativeToolTip": "..\\Task\\Task\\DTOs\\VehicleDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:34:32.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "PurchaseDtos.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\PurchaseDtos.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\DTOs\\PurchaseDtos.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\PurchaseDtos.cs",
+              "RelativeToolTip": "..\\Task\\Task\\DTOs\\PurchaseDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:34:27.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OtpDtos.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\OtpDtos.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\DTOs\\OtpDtos.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\OtpDtos.cs",
+              "RelativeToolTip": "..\\Task\\Task\\DTOs\\OtpDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:34:15.028Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "..\\Task\\Task\\DTOs\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\Task\\Task\\DTOs\\AuthDtos.cs",
+              "RelativeToolTip": "..\\Task\\Task\\DTOs\\AuthDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:33:54.466Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "20260212061453_AddUserRole.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Migrations\\20260212061453_AddUserRole.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260212061453_AddUserRole.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Migrations\\20260212061453_AddUserRole.cs",
+              "RelativeToolTip": "Migrations\\20260212061453_AddUserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T06:14:53.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "20260212053637_AddPasswordHash.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Migrations\\20260212053637_AddPasswordHash.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260212053637_AddPasswordHash.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Migrations\\20260212053637_AddPasswordHash.cs",
+              "RelativeToolTip": "Migrations\\20260212053637_AddPasswordHash.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T05:36:37.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260210133051_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Migrations\\20260210133051_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260210133051_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Migrations\\20260210133051_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260210133051_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T13:30:54.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260210132002_UpdateUserConstraints.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Migrations\\20260210132002_UpdateUserConstraints.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260210132002_UpdateUserConstraints.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Migrations\\20260210132002_UpdateUserConstraints.cs",
+              "RelativeToolTip": "Migrations\\20260210132002_UpdateUserConstraints.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T13:20:02.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-10T11:39:23.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "WebApplication4.http",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\WebApplication4.http",
+              "RelativeDocumentMoniker": "WebApplication4.http",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\WebApplication4.http",
+              "RelativeToolTip": "WebApplication4.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-02-10T11:31:04.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UpdateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\DTOs\\UpdateUserDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UpdateUserDto.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\DTOs\\UpdateUserDto.cs",
+              "RelativeToolTip": "DTOs\\UpdateUserDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T09:13:22.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UserProfile.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Mappings\\UserProfile.cs",
+              "RelativeDocumentMoniker": "Mappings\\UserProfile.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Mappings\\UserProfile.cs",
+              "RelativeToolTip": "Mappings\\UserProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T09:11:26.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CreateUserDto.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\DTOs\\CreateUserDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\CreateUserDto.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\DTOs\\CreateUserDto.cs",
+              "RelativeToolTip": "DTOs\\CreateUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T09:06:23.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\DTOs\\UserDto.cs",
+              "RelativeDocumentMoniker": "DTOs\\UserDto.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\DTOs\\UserDto.cs",
+              "RelativeToolTip": "DTOs\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T09:02:17.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ApiKeyAuthAttribute.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Security\\ApiKeyAuthAttribute.cs",
+              "RelativeDocumentMoniker": "Security\\ApiKeyAuthAttribute.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Security\\ApiKeyAuthAttribute.cs",
+              "RelativeToolTip": "Security\\ApiKeyAuthAttribute.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBEAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T01:22:38.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "WebApplication4",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\WebApplication4.csproj",
+              "RelativeDocumentMoniker": "WebApplication4.csproj",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\WebApplication4.csproj",
+              "RelativeToolTip": "WebApplication4.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-10T01:04:51.626Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T12:36:29.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "WebApplication4.csproj",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\WebApplication4.csproj",
+              "RelativeDocumentMoniker": "WebApplication4.csproj",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\WebApplication4.csproj",
+              "RelativeToolTip": "WebApplication4.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAABBwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-09T12:28:45.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowEcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T11:55:43.418Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-09T11:53:02.523Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T11:52:03.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "Models\\Users.cs",
+              "ToolTip": "C:\\Users\\hassa\\source\\repos\\WebApplication4\\Models\\Users.cs",
+              "RelativeToolTip": "Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-09T11:43:09.828Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
